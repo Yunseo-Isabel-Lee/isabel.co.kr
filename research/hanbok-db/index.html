@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>한복 유물 데이터 아카이브를 위한 DB 설계 | 이윤서 석사논문</title>
-  <meta name="description" content="한복 유물 데이터를 체계적으로 기록하고 찾아보기 위한 데이터베이스 설계 연구. 단국대학교 석주선기념박물관 소장품을 다룬 이윤서의 석사학위논문(2025) 소개.">
+  <meta name="description" content="전통복식 유물 데이터를 체계적으로 기록하고 찾아보기 위한 한복 데이터베이스 설계 연구. 단국대학교 석주선기념박물관 소장품을 다룬 이윤서의 석사학위논문(2025) 소개.">
   <link rel="canonical" href="https://isabel.co.kr/research/hanbok-db/">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://isabel.co.kr/research/hanbok-db/">
   <meta property="og:title" content="한복 유물 데이터 아카이브를 위한 DB 설계">
-  <meta property="og:description" content="한복 유물 데이터를 체계적으로 기록하고 찾아보기 위한 데이터베이스 설계 연구. 단국대학교 석주선기념박물관 소장품을 다룬 이윤서의 석사학위논문(2025) 소개.">
+  <meta property="og:description" content="전통복식 유물 데이터를 체계적으로 기록하고 찾아보기 위한 한복 데이터베이스 설계 연구. 단국대학교 석주선기념박물관 소장품을 다룬 이윤서의 석사학위논문(2025) 소개.">
   <meta property="og:image" content="https://isabel.co.kr/images/hero1.jpg">
   <meta property="og:locale" content="ko_KR">
   <meta name="citation_title" content="한복 유물 데이터 아카이브를 위한 DB 설계: 단국대학교 석주선기념박물관 소장품을 중심으로">
@@ -17,7 +17,7 @@
   <meta name="citation_publication_date" content="2025/02">
   <meta name="citation_dissertation_institution" content="단국대학교 대학원">
   <meta name="citation_language" content="ko">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Thesis", "name": "한복 유물 데이터 아카이브를 위한 DB 설계: 단국대학교 석주선기념박물관 소장품을 중심으로", "headline": "한복 유물 데이터 아카이브를 위한 DB 설계: 단국대학교 석주선기념박물관 소장품을 중심으로", "inLanguage": "ko", "url": "https://isabel.co.kr/research/hanbok-db/", "datePublished": "2025-02", "inSupportOf": "이학석사", "about": ["한복", "한복 데이터", "한복 데이터베이스", "디지털 아카이브"], "sameAs": "https://www.riss.kr/link?id=T17183184", "sourceOrganization": {"@type": "CollegeOrUniversity", "name": "단국대학교 대학원 전통의상학과"}, "author": {"@type": "Person", "name": "이윤서", "alternateName": ["Yunseo Isabel Lee", "Yunseo Lee", "Yun Seo Lee", "李允瑞"], "url": "https://isabel.co.kr/", "sameAs": ["https://orcid.org/0009-0006-4281-0628", "https://hanboklab.com/"]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Thesis", "name": "한복 유물 데이터 아카이브를 위한 DB 설계: 단국대학교 석주선기념박물관 소장품을 중심으로", "headline": "한복 유물 데이터 아카이브를 위한 DB 설계: 단국대학교 석주선기념박물관 소장품을 중심으로", "inLanguage": "ko", "url": "https://isabel.co.kr/research/hanbok-db/", "datePublished": "2025-02", "inSupportOf": "이학석사", "about": ["한복", "한복 데이터", "한복 데이터베이스", "전통복식 데이터", "복식 유물 데이터", "디지털 아카이브"], "sameAs": "https://www.riss.kr/link?id=T17183184", "sourceOrganization": {"@type": "CollegeOrUniversity", "name": "단국대학교 대학원 전통의상학과"}, "author": {"@type": "Person", "name": "이윤서", "alternateName": ["Yunseo Isabel Lee", "Yunseo Lee", "Yun Seo Lee", "李允瑞"], "url": "https://isabel.co.kr/", "sameAs": ["https://orcid.org/0009-0006-4281-0628", "https://hanboklab.com/"]}}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500&family=Montserrat:wght@500;600&family=Noto+Sans+KR:wght@300..700&display=swap" rel="stylesheet">
@@ -88,7 +88,7 @@
 
       <section>
         <h2><span>논문 소개</span></h2>
-        <p>한복 유물 데이터를 체계적으로 기록하고 찾아보기 위한 데이터베이스(DB) 설계를 다룬 석사학위논문이다. 단국대학교 석주선기념박물관 소장품을 대상으로 하였다.</p>
+        <p>전통복식 유물 데이터를 체계적으로 기록하고 찾아보기 위한 데이터베이스(DB) 설계를 다룬 석사학위논문이다. 단국대학교 석주선기념박물관 소장 한복 유물을 대상으로 하였다.</p>
       </section>
 
       <section>
@@ -105,7 +105,6 @@
           <dt>학위</dt><dd>이학석사, 단국대학교 대학원 전통의상학과</dd>
           <dt>발행</dt><dd>2025년 2월</dd>
           <dt>주제어</dt><dd>한복, 유물, RDB, 메타데이터, 이력</dd>
-          <dt>연구 주제</dt><dd>한복 데이터, 한복 데이터베이스, 한복 아카이브, 복식 유물 메타데이터</dd>
         </dl>
       </section>
 

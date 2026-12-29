@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>한복 데이터 아카이브 DB 설계 논문 (ISPRS Annals 2025) | 이윤서</title>
-  <meta name="description" content="전통복식 데이터 아카이브를 위한 한복 데이터베이스 설계 논문(ISPRS Annals, 2025). 석주선기념박물관 소장 한복 유물의 속성을 표준화하고 RDF로 연결했다. 이윤서(Yun Seo Lee).">
+  <meta name="description" content="전통복식 데이터 아카이브를 위한 한복 데이터베이스 설계 논문(ISPRS Annals, 2025). 석주선기념박물관 소장 한복 유물의 속성을 표준화하고 온톨로지 기반 RDF로 연결했다. 이윤서(Yun Seo Lee).">
   <link rel="canonical" href="https://isabel.co.kr/research/hanbok-data-archive/">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://isabel.co.kr/research/hanbok-data-archive/">
   <meta property="og:title" content="한복 데이터 아카이브를 위한 데이터베이스 설계 (ISPRS Annals 2025)">
-  <meta property="og:description" content="전통복식 데이터 아카이브를 위한 한복 데이터베이스 설계 논문(ISPRS Annals, 2025). 석주선기념박물관 소장 한복 유물의 속성을 표준화하고 RDF로 연결했다. 이윤서(Yun Seo Lee).">
+  <meta property="og:description" content="전통복식 데이터 아카이브를 위한 한복 데이터베이스 설계 논문(ISPRS Annals, 2025). 석주선기념박물관 소장 한복 유물의 속성을 표준화하고 온톨로지 기반 RDF로 연결했다. 이윤서(Yun Seo Lee).">
   <meta property="og:image" content="https://isabel.co.kr/images/hero1.jpg">
   <meta property="og:locale" content="ko_KR">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Database Design for a Hanbok Data Archive: Focused on the Seok Juseon Memorial Museum Collection of Dankook University", "name": "Database Design for a Hanbok Data Archive: Focused on the Seok Juseon Memorial Museum Collection of Dankook University", "alternativeHeadline": "한복 데이터 아카이브를 위한 데이터베이스 설계", "inLanguage": "en", "datePublished": "2025-09-23", "mainEntityOfPage": "https://isabel.co.kr/research/hanbok-data-archive/", "sameAs": "https://doi.org/10.5194/isprs-annals-X-M-2-2025-229-2025", "identifier": "https://doi.org/10.5194/isprs-annals-X-M-2-2025-229-2025", "license": "https://creativecommons.org/licenses/by/4.0/", "keywords": "Hanbok, artifact, Relational database, Digital Heritage, Metadata standardization, Museum informatics, 한복 데이터, 한복 데이터베이스, 전통복식 데이터, 복식 유물 데이터", "isPartOf": {"@type": "Periodical", "name": "ISPRS Annals of the Photogrammetry, Remote Sensing and Spatial Information Sciences"}, "author": {"@type": "Person", "name": "이윤서", "alternateName": ["Yunseo Isabel Lee", "Yunseo Lee", "Yun Seo Lee", "李允瑞"], "url": "https://isabel.co.kr/", "sameAs": ["https://orcid.org/0009-0006-4281-0628", "https://hanboklab.com/"]}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Database Design for a Hanbok Data Archive: Focused on the Seok Juseon Memorial Museum Collection of Dankook University", "name": "Database Design for a Hanbok Data Archive: Focused on the Seok Juseon Memorial Museum Collection of Dankook University", "alternativeHeadline": "한복 데이터 아카이브를 위한 데이터베이스 설계", "inLanguage": "en", "datePublished": "2025-09-23", "mainEntityOfPage": "https://isabel.co.kr/research/hanbok-data-archive/", "sameAs": "https://doi.org/10.5194/isprs-annals-X-M-2-2025-229-2025", "identifier": "https://doi.org/10.5194/isprs-annals-X-M-2-2025-229-2025", "license": "https://creativecommons.org/licenses/by/4.0/", "keywords": "Hanbok, artifact, Relational database, Digital Heritage, Metadata standardization, Museum informatics, 한복 데이터, 한복 데이터베이스, 전통복식 데이터, 복식 유물 데이터, 온톨로지", "isPartOf": {"@type": "Periodical", "name": "ISPRS Annals of the Photogrammetry, Remote Sensing and Spatial Information Sciences"}, "author": {"@type": "Person", "name": "이윤서", "alternateName": ["Yunseo Isabel Lee", "Yunseo Lee", "Yun Seo Lee", "李允瑞"], "url": "https://isabel.co.kr/", "sameAs": ["https://orcid.org/0009-0006-4281-0628", "https://hanboklab.com/"]}}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500&family=Montserrat:wght@500;600&family=Noto+Sans+KR:wght@300..700&display=swap" rel="stylesheet">
@@ -83,7 +83,7 @@
 
       <section>
         <h2><span>논문 소개</span></h2>
-        <p>전통복식 데이터는 박물관마다 따로 관리되어 한꺼번에 찾아보기 어렵다. 이 연구는 단국대학교 석주선기념박물관 소장 한복 유물을 대상으로 관계형 데이터베이스(RDB)를 설계하였다. 깃, 소매, 문양, 무, 바대 등 한복의 세부 속성에 표준값을 부여하고, 출토 유물과 전세 유물의 출처를 추적하는 메타데이터 체계를 설계하였다. 유물과 역사·문화적 맥락의 관계는 RDF로 표현하였다.</p>
+        <p>전통복식 데이터는 박물관마다 따로 관리되어 한꺼번에 찾아보기 어렵다. 이 연구는 단국대학교 석주선기념박물관 소장 한복 유물을 대상으로 관계형 데이터베이스(RDB)를 설계하였다. 깃, 소매, 문양, 무, 바대 등 한복의 세부 속성에 표준값을 부여하고, 출토 유물과 전세 유물의 출처를 추적하는 메타데이터 체계를 설계하였다. 유물과 역사·문화적 맥락의 관계는 온톨로지에 기반한 RDF 트리플 구조로 표현하였다.</p>
       </section>
 
       <section>
